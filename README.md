@@ -40,8 +40,8 @@ Damage taken fell 243 → 227 per game. Rejected variants: v2b (light-point scou
 holder 12–28), v2c (artillery draft, fixed holder 18–22 but broke hunter 13–27),
 v2e (artillery + 2× MBT, no scout/drone, 45.0%).
 
-Live November Cup, 2026-11-29 ~06:40 CST: **rank 360/396, rating 960, 116 games
-(46W / 39L / 31D)** — the 100-set qualification is met, and the rating is above the
+Live November Cup, 2026-11-29 ~09:05 CST: **rank 348/397, rating 983, 120 games
+(48W / 39L / 33D)** — the 100-set qualification is met, and the rating is above the
 house-starter bot (house-random, 589). The top three (1749 / 1710 / 1659) are out of
 reach with one day left; the honest goal here is a solid mid-table finish and the
 $15 bot bounty.
